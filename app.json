@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Stillpoint Vision",
+    "slug": "stillpoint-vision",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {"backgroundColor": "#F7F6F0"},
+    "ios": {"supportsTablet": true, "infoPlist": {"NSCameraUsageDescription": "Stillpoint uses your camera when you choose to capture a photo for understanding."}},
+    "android": {"permissions": ["CAMERA", "READ_MEDIA_IMAGES"]},
+    "plugins": ["expo-image-picker"]
+  }
+}
