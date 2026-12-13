@@ -16,23 +16,18 @@ Stillpoint pairs a peaceful sage-and-cream interface with a simple image-underst
 - **Saved moments** for returning to images that stood out
 - **Expo + React Native** for a straightforward iOS and Android development workflow
 - **A vision service seam** ready for a backend integration
-- 
-<img
+-<img
   src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSp9DTPX8B9xFbCd1eQnTYqRRvB1qnUpHj2T3AFbTlw4Q&s=10"
   alt="Image preview"
-  width="100%"
+  width="600"
 />
 
-<img
-  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5k2gyN8cOI3rAScaObGXu0uHTeeMPdAjxWXK_94UZ1Q&s=10"
-  alt="Image preview"
-  width="100%"
-/>
+
 
 <img
   src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeSc0MuBU9vPB1kkTlhMNh7wKy6_w2xJh55iwskQ-FMg&s=10"
   alt="Image preview"
-  width="100%"
+  width="600"
 />
 
 ## 📱 App flow
